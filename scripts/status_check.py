@@ -16,8 +16,8 @@ def check(url):
             with urllib.request.urlopen(req, timeout=20) as r:
                 return url, r.status
         except urllib.error.HTTPError as e:
-            if method == "GET" or e.code not in (403, 405):
-                return url, e.code
+            if method == "GET":
+                return url, e.code  # HEAD failed: try a normal GET before calling it broken
         except Exception as e:
             if method == "GET":
                 return url, type(e).__name__
