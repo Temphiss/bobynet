@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BobyNet — Free study resources for students</title>
+<meta name="description" content="BobyNet: free study resources, study tools and AI-ready tutoring help for high school and college students.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top"><span class="dot"></span>BobyNet</a>
+  <nav>
+    <a href="#resources">Resources</a>
+    <a href="#tools">Study tools</a>
+    <a href="#tutor">AI tutor</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow">Since 2020 · used by 1,500+ students</p>
+    <h1>Everything you need to study,<br>in one place.</h1>
+    <p class="lede">Hand-picked free resources for every subject, plus timers, flashcards and a GPA calculator that run right in your browser. No sign-up.</p>
+    <div class="cta">
+      <a class="btn primary" href="#resources">Browse resources</a>
+      <a class="btn" href="#tools">Open study tools</a>
+    </div>
+    <label class="search">
+      <input id="q" type="search" placeholder="Search resources: calculus, essays, SAT, Python…" autocomplete="off">
+    </label>
+  </section>
+
+  <section id="resources">
+    <h2>Resources by subject</h2>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No matches. Try another word.</p>
+  </section>
+
+  <section id="tools">
+    <h2>Study tools</h2>
+    <div class="tools">
+      <article class="card tool">
+        <h3>Focus timer</h3>
+        <p class="muted">25 minutes of work, 5 minutes of rest.</p>
+        <div class="timer" id="timer">25:00</div>
+        <p class="mode" id="mode">Focus</p>
+        <div class="row">
+          <button class="btn primary" id="tStart">Start</button>
+          <button class="btn" id="tReset">Reset</button>
+        </div>
+      </article>
+
+      <article class="card tool">
+        <h3>Flashcards</h3>
+        <p class="muted">Add cards, then flip through them.</p>
+        <div class="flash" id="flash" tabindex="0"><span id="flashText">Add a card to start</span></div>
+        <div class="row">
+          <button class="btn" id="fPrev">←</button>
+          <button class="btn" id="fFlip">Flip</button>
+          <button class="btn" id="fNext">→</button>
+        </div>
+        <form id="fForm" class="stack">
+          <input id="fFront" placeholder="Front (question)" required>
+          <input id="fBack" placeholder="Back (answer)" required>
+          <div class="row">
+            <button class="btn primary" type="submit">Add card</button>
+            <button class="btn" type="button" id="fClear">Clear all</button>
+          </div>
+        </form>
+      </article>
+
+      <article class="card tool">
+        <h3>GPA calculator</h3>
+        <p class="muted">4.0 scale, weighted by credit hours.</p>
+        <div id="gpaRows" class="stack"></div>
+        <div class="row">
+          <button class="btn" id="gAdd">+ Class</button>
+        </div>
+        <div class="gpa">GPA <strong id="gpaOut">—</strong></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="tutor" class="card tutor">
+    <div>
+      <p class="eyebrow">In progress</p>
+      <h2>AI tutor</h2>
+      <p>BobyNet is adding an AI tutor that explains homework step by step instead of just giving answers. Until it launches, these free tutors are the best places to get help:</p>
+      <ul class="links">
+        <li><a href="https://www.khanacademy.org/khan-labs" target="_blank" rel="noopener">Khanmigo by Khan Academy</a></li>
+        <li><a href="https://www.wolframalpha.com" target="_blank" rel="noopener">Wolfram|Alpha (math steps)</a></li>
+        <li><a href="https://owl.purdue.edu" target="_blank" rel="noopener">Purdue OWL (writing)</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About BobyNet</h2>
+    <p>BobyNet started in March 2020, when school went online and students needed one reliable place to find study material. It's built and kept up by <a href="https://github.com/Temphiss" target="_blank" rel="noopener">Abdulmoiz Arfan</a>, a Data Science student at the University of Illinois Chicago.</p>
+    <p class="muted">BobyNet only links to free, official resources. Every tool runs in your browser, and your flashcards stay on your own device.</p>
+  </section>
+</main>
+
+<footer>© <span id="yr"></span> BobyNet · Built by Abdulmoiz Arfan</footer>
+<script src="app.js"></script>
+</body>
+</html>
