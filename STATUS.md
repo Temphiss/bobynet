@@ -1,6 +1,6 @@
 # BobyNet status
 
-Last checked: **2026-12-22 20:03 UTC** (runs automatically every day)
+Last checked: **2026-12-23 19:43 UTC** (runs automatically every day)
 
 - Site: 🔴 down (404)
 - Resource links working: **22 / 22**
